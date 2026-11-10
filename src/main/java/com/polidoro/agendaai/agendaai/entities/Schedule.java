@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "tb_appoiments")
-public class Appoiments {
+public class Schedule {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -17,13 +17,13 @@ public class Appoiments {
     @JoinColumn(name = "client_id")
     private User client;
 
-    public Appoiments(Long id, LocalDateTime dateTime, User client) {
+    public Schedule(Long id, LocalDateTime dateTime, User client) {
         Id = id;
         this.dateTime = dateTime;
         this.client = client;
     }
 
-    public Appoiments() {
+    public Schedule() {
     }
 
     public void setClient(User client) {

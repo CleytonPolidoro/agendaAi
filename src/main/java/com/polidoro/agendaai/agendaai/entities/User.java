@@ -16,16 +16,16 @@ public class User {
     private String phone;
 
     @OneToMany(mappedBy = "client")
-    private List<Appoiments> appoiments = new ArrayList<>();
+    private List<Schedule> schedules = new ArrayList<>();
 
     public User() {
     }
 
-    public User(Long id, String name, String phone, List<Appoiments> appoiments) {
+    public User(Long id, String name, String phone, List<Schedule> schedules) {
         Id = id;
         this.name = name;
         this.phone = phone;
-        this.appoiments = appoiments;
+        this.schedules = schedules;
     }
 
     public Long getId() {
@@ -52,7 +52,7 @@ public class User {
         this.phone = phone;
     }
 
-    public List<Appoiments> getAppoiments() {
-        return appoiments;
+    public List<Schedule> getschedules() {
+        return schedules;
     }
 }
