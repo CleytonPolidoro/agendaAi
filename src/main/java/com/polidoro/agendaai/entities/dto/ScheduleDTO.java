@@ -1,6 +1,8 @@
 package com.polidoro.agendaai.entities.dto;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.polidoro.agendaai.entities.Schedule;
+import com.polidoro.agendaai.entities.User;
 
 import java.time.format.DateTimeFormatter;
 import java.time.format.TextStyle;
@@ -19,7 +21,15 @@ public class ScheduleDTO {
         this.dayOfWeek = entity.getDateTime().getDayOfWeek().getDisplayName(TextStyle.FULL, new Locale("pt", "BR"));
         this.date = entity.getDateTime().format(DateTimeFormatter.ofPattern("dd-MM-yyyy")).toString();
         this.hour = entity.getDateTime().format(DateTimeFormatter.ofPattern("hh:mm")).toString();
-        this.client = new UserDTO(entity.getClient());
+    }
+
+
+    public ScheduleDTO(Schedule entity, User user) {
+        this.id = entity.getId();
+        this.dayOfWeek = entity.getDateTime().getDayOfWeek().getDisplayName(TextStyle.FULL, new Locale("pt", "BR"));
+        this.date = entity.getDateTime().format(DateTimeFormatter.ofPattern("dd-MM-yyyy")).toString();
+        this.hour = entity.getDateTime().format(DateTimeFormatter.ofPattern("hh:mm")).toString();
+        this.client = new UserDTO(user);
     }
 
     public ScheduleDTO() {

@@ -18,6 +18,6 @@ public class ScheduleService {
     @Transactional(readOnly = true)
     public Page<ScheduleDTO> findAll(Pageable pageable, String name){
         Page<Schedule> result = repository.searchByName(pageable, name);
-        return result.map(x -> new ScheduleDTO(x));
+        return result.map(x -> new ScheduleDTO(x, x.getClient()));
     }
 }
