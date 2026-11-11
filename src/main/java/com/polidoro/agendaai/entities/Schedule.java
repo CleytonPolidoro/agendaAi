@@ -1,4 +1,4 @@
-package com.polidoro.agendaai.agendaai.entities;
+package com.polidoro.agendaai.entities;
 
 import jakarta.persistence.*;
 

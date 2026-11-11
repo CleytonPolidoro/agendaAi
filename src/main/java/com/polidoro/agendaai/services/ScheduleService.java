@@ -1,8 +1,8 @@
-package com.polidoro.agendaai.agendaai.service;
+package com.polidoro.agendaai.services;
 
-import com.polidoro.agendaai.agendaai.dto.ScheduleDTO;
-import com.polidoro.agendaai.agendaai.entities.Schedule;
-import com.polidoro.agendaai.agendaai.repository.ScheduleRepository;
+import com.polidoro.agendaai.entities.dto.ScheduleDTO;
+import com.polidoro.agendaai.entities.Schedule;
+import com.polidoro.agendaai.repositories.ScheduleRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

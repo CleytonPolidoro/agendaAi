@@ -1,7 +1,6 @@
-package com.polidoro.agendaai.agendaai.repository;
+package com.polidoro.agendaai.repositories;
 
-import com.polidoro.agendaai.agendaai.entities.Schedule;
-import com.polidoro.agendaai.agendaai.entities.User;
+import com.polidoro.agendaai.entities.Schedule;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

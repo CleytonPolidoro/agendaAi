@@ -1,9 +1,7 @@
-package com.polidoro.agendaai.agendaai.dto;
+package com.polidoro.agendaai.entities.dto;
 
-import com.polidoro.agendaai.agendaai.entities.Schedule;
-import com.polidoro.agendaai.agendaai.entities.User;
+import com.polidoro.agendaai.entities.Schedule;
 
-import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.TextStyle;
 import java.util.Locale;
